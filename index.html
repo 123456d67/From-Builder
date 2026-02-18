@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Builder</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Form Builder</h1>
+            <button id="exportBtn" class="btn-primary">Export JSON</button>
+        </header>
+
+        <div class="main-content">
+            <!-- Toolbox -->
+            <aside class="toolbox">
+                <h2>Field Types</h2>
+                <div class="field-list">
+                    <div class="field-item" draggable="true" data-type="text">
+                        <span class="icon">📝</span>
+                        <span>Text Input</span>
+                    </div>
+                    <div class="field-item" draggable="true" data-type="email">
+                        <span class="icon">📧</span>
+                        <span>Email</span>
+                    </div>
+                    <div class="field-item" draggable="true" data-type="number">
+                        <span class="icon">🔢</span>
+                        <span>Number</span>
+                    </div>
+                    <div class="field-item" draggable="true" data-type="password">
+                        <span class="icon">🔒</span>
+                        <span>Password</span>
+                    </div>
+                    <div class="field-item" draggable="true" data-type="textarea">
+                        <span class="icon">📄</span>
+                        <span>Textarea</span>
+                    </div>
+                    <div class="field-item" draggable="true" data-type="checkbox">
+                        <span class="icon">☑️</span>
+                        <span>Checkbox</span>
+                    </div>
+                    <div class="field-item" draggable="true" data-type="radio">
+                        <span class="icon">🔘</span>
+                        <span>Radio Button</span>
+                    </div>
+                    <div class="field-item" draggable="true" data-type="select">
+                        <span class="icon">📋</span>
+                        <span>Dropdown</span>
+                    </div>
+                    <div class="field-item" draggable="true" data-type="date">
+                        <span class="icon">📅</span>
+                        <span>Date Picker</span>
+                    </div>
+                    <div class="field-item" draggable="true" data-type="submit">
+                        <span class="icon">✅</span>
+                        <span>Submit Button</span>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Form Canvas -->
+            <main class="canvas">
+                <h2>Form Canvas</h2>
+                <div id="formCanvas" class="form-canvas">
+                    <p class="empty-message">Drag and drop fields here to build your form</p>
+                </div>
+            </main>
+
+            <!-- Properties Panel -->
+            <aside class="properties">
+                <h2>Properties</h2>
+                <div id="propertiesPanel" class="properties-panel">
+                    <p class="empty-message">Select a field to edit its properties</p>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <!-- Export Modal -->
+    <div id="exportModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Export Form JSON</h2>
+            <textarea id="jsonOutput" readonly></textarea>
+            <button id="copyBtn" class="btn-primary">Copy to Clipboard</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
